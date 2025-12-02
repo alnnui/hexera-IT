@@ -18,7 +18,7 @@ export const translations = {
     },
     home: {
       hero: {
-        title: 'Every Woman Deserves Dignity',
+        title: 'Diginity Starts Here',
         subtitle:
           'Breaking the silence around menstrual health and postpartum depression across Central Asia',
         description:
@@ -434,7 +434,7 @@ export const translations = {
     },
     home: {
       hero: {
-        title: 'Каждая женщина заслуживает достоинства',
+        title: 'Достоинство начинается здесь',
         subtitle:
           'Разрушаем молчание вокруг менструального здоровья и послеродовой депрессии в Центральной Азии',
         description:
@@ -771,7 +771,7 @@ export const translations = {
     },
     home: {
       hero: {
-        title: 'Әрбір әйел қадір-қасиетке лайық',
+        title: 'Қадір-қасиет осы жерден өз бойын табады',
         subtitle:
           'Орталық Азияда менструалдық денсаулық және туыттан кейінгі депрессия туралы үнсіздікті бұзу',
         description:
